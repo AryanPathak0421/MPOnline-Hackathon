@@ -4,8 +4,8 @@
   "description": "AI-Powered Career Readiness & Employability Platform Backend",
   "main": "server.js",
   "scripts": {
-    "start": "node api.js && node server.js",
-    "dev": "node api.js && nodemon server.js",
+    "start": "node init && node server.js",
+    "dev": "node init && nodemon server.js",
     "test": "jest --detectOpenHandles"
   },
   "keywords": [
